@@ -1,0 +1,156 @@
+@import "tailwindcss";
+
+/* Reset margins on html/body only */
+html, body, #root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* Light mode background gradient */
+.bg-gradient-light {
+  background-image: linear-gradient(to bottom right, #f0f9ff, #e0e7ff, #fce7f3, #f0f9ff);
+}
+
+/* Dark mode background gradient */
+.bg-gradient-slate-purple-slate {
+  background-image: linear-gradient(to bottom right, #0f172a, #6d28d9, #0f172a);
+}
+
+/* Light mode text colors */
+.light .text-white {
+  color: #1e293b;
+}
+
+.light .text-white\/90 {
+  color: rgba(30, 41, 59, 0.9);
+}
+
+.light .text-white\/80 {
+  color: rgba(30, 41, 59, 0.8);
+}
+
+.light .text-white\/70 {
+  color: rgba(30, 41, 59, 0.7);
+}
+
+.light .text-white\/60 {
+  color: rgba(30, 41, 59, 0.6);
+}
+
+.light .text-white\/50 {
+  color: rgba(30, 41, 59, 0.5);
+}
+
+.light .text-white\/40 {
+  color: rgba(30, 41, 59, 0.4);
+}
+
+/* Light mode glass effects */
+.light .bg-white\/10 {
+  background-color: rgba(99, 102, 241, 0.1);
+}
+
+.light .bg-white\/5 {
+  background-color: rgba(99, 102, 241, 0.08);
+}
+
+.light .bg-white\/20 {
+  background-color: rgba(99, 102, 241, 0.15);
+}
+
+.light .border-white\/10 {
+  border-color: rgba(99, 102, 241, 0.2);
+}
+
+.light .border-white\/20 {
+  border-color: rgba(99, 102, 241, 0.3);
+}
+
+/* Light mode navigation */
+.light .bg-slate-900\/80 {
+  background-color: rgba(255, 255, 255, 0.9);
+  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px);
+}
+
+.light .bg-slate-900\/95 {
+  background-color: rgba(255, 255, 255, 0.95);
+}
+
+/* Light mode placeholder */
+.light .placeholder-white\/40::placeholder {
+  color: rgba(30, 41, 59, 0.4);
+}
+
+/* Custom gradient classes for Tailwind CSS 4.1 */
+.bg-gradient-blue-purple {
+  background-image: linear-gradient(to right, #3b82f6, #8b5cf6);
+}
+
+.bg-gradient-purple-pink {
+  background-image: linear-gradient(to right, #8b5cf6, #ec4899);
+}
+
+.bg-gradient-blue-purple-pink {
+  background-image: linear-gradient(to right, #3b82f6, #8b5cf6, #ec4899);
+}
+
+.bg-gradient-pink-purple-blue {
+  background-image: linear-gradient(to right, #ec4899, #8b5cf6, #3b82f6);
+}
+
+.bg-gradient-blue-cyan {
+  background-image: linear-gradient(to right, #3b82f6, #06b6d4);
+}
+
+.bg-gradient-emerald-teal {
+  background-image: linear-gradient(to right, #10b981, #0d9488);
+}
+
+.bg-gradient-pink-rose {
+  background-image: linear-gradient(to right, #ec4899, #f43f5e);
+}
+
+.bg-gradient-amber-orange {
+  background-image: linear-gradient(to right, #f59e0b, #f97316);
+}
+
+.bg-gradient-slate-purple-slate {
+  background-image: linear-gradient(to bottom right, #0f172a, #6d28d9, #0f172a);
+}
+
+/* For text gradients */
+.text-gradient-blue-purple-pink {
+  background: linear-gradient(to right, #60a5fa, #a78bfa, #f472b6);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-gradient-blue-purple {
+  background: linear-gradient(to right, #60a5fa, #a78bfa);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Background gradients */
+.bg-gradient-br {
+  background-image: linear-gradient(to bottom right, var(--tw-gradient-stops));
+}
+
+.bg-gradient-tr {
+  background-image: linear-gradient(to top right, var(--tw-gradient-stops));
+}
+
+.bg-gradient-t {
+  background-image: linear-gradient(to top, var(--tw-gradient-stops));
+}
+
+/* For from-blue-400 via-purple-400 to-pink-400 */
+.from-blue-400\\/to-purple-400\\/to-pink-400 {
+  --tw-gradient-stops: #60a5fa, #a78bfa, #f472b6;
+}
